@@ -59,6 +59,16 @@ body.modal-open{position:fixed;inset-inline:0;bottom:auto;width:100%;overflow:hi
  .modal--event{--form-pad:12px}
  #eventForm .form-actions .button{padding-inline:9px;font-size:13px;gap:5px}
 }
+/* Keep the dashboard header within the smallest supported mobile viewport. */
+@media(max-width:350px){
+ .topbar{gap:7px}
+ .topbar-left{min-width:0}
+ .topbar .mobile-brand{font-size:17px;gap:6px;white-space:nowrap}
+ .mobile-brand .brand-mark{width:29px;height:29px;font-size:19px;flex-shrink:0}
+ .topbar-right{gap:4px;flex-shrink:0}
+ .topbar-right #syncWrap{display:none}
+ .topbar .button{gap:4px;padding-inline:7px}
+}
 .auth-shell{min-height:100dvh;padding:28px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at 15% 0%,var(--accent-soft),transparent 58%),var(--bg)}.auth-card{width:min(100%,440px);padding:36px 32px;border:1px solid var(--border);border-radius:26px;background:var(--surface);box-shadow:0 24px 80px #30235a15}.auth-card>.brand-mark{width:58px;height:58px;border-radius:17px;margin-bottom:16px}.auth-copy h1{font-size:30px;letter-spacing:-1px;margin:0 0 4px}.auth-copy p{color:var(--muted);margin:0 0 22px}.auth-feature{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:var(--accent-soft);color:var(--accent);padding:12px;border-radius:12px;margin:0 0 26px}.auth-card h2{font-size:20px;margin:0 0 20px}.auth-fields{display:grid;gap:10px}.auth-fields label{font-size:13px;font-weight:650;color:var(--muted)}.auth-fields input{width:100%;height:46px;font-size:16px;padding:0 13px;border:1px solid var(--border);border-radius:11px;color:var(--text);background:var(--surface-2)}.auth-message{margin:0;font-size:13px;color:var(--muted);line-height:1.5}.auth-message:empty{display:none}.auth-submit{justify-content:center;min-height:46px;margin-top:8px;width:100%}.auth-switch{display:block;margin:20px auto 10px;color:var(--accent);font-weight:650;background:transparent;border:0;cursor:pointer;padding:7px}.auth-note{text-align:center;margin:15px 0 0}.auth-card .button:disabled{opacity:.55;cursor:wait}@media(max-width:480px){.auth-card{padding:26px 22px}}</style></head>
 <body><div id="app" aria-live="polite"><div class="loading"><div class="brand-mark">S</div><h2>StudyHub</h2><p>Preparando tu espacio de estudio…</p></div></div><div id="overlay"></div><div id="toasts" role="status" aria-live="polite"></div><script>'use strict';
 const $=s=>document.querySelector(s), h=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
